@@ -8,7 +8,7 @@ mol = gto.M(
 
     ''',
     basis='sto-3g',
-    unit='Angstrom',
+    unit='Bohr',
     verbose=4,
 )
 
